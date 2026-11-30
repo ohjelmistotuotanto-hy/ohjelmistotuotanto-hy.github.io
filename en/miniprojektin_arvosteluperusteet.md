@@ -208,7 +208,41 @@ The maximum for the sprint is 2.5 points.
 
 ### Final steps
 
-_Coming later!_
+#### Final demo and the end of sprint 4
+
+As you know, the final demos are held
+- on Tuesday 8.12. at 14–16 in B123
+- on Wednesday 9.12. at 10–12 in B123
+
+Each group has about 5 minutes for the demo. 4 minutes of this time are used to present the product. The time is short, so present only a few core features of the product. During the last minute of the final demo, the group briefly tells about its experiences: what went well and what could have been improved.
+
+Read carefully the grading criteria related to the final demo in the grading criteria of the fourth sprint. The time is short, so pay special attention to the following criterion
+- _you can connect the computer to the projector quickly (in 5 seconds) so that the display is configured correctly_
+
+In the final demo, you demo the software in the state it is in at the time of the demo. You can still continue the sprint until Friday 11.12. at 16 if you still have working hours left. The sprints are graded only after this.
+
+There is no separate customer meeting at the end of sprint 4.
+
+#### Peer review
+
+- The individual scoring mentioned at the beginning of the grading criteria is based on, among other things, the peer review
+- Every group member must give **peer review by Sun 20.12. at 23:59**
+  - Giving peer review is _compulsory_. If the peer review is missing, your individual mini project points are -1.5p
+- Peer review is given on the miniproject tab of the [submission app]({{site.stats_url}})
+  - Group members do not see each other's peer reviews
+
+#### Report
+
+In addition to the peer review, the group writes a short report (about 2 pages) on how the project went
+
+- Go over the problems encountered during each sprint (related to the process, project work and technical matters)
+- What went well in the project, what should be improved for next time
+- What you learned, what you would have liked to learn, what felt useless
+- If the report is missing, 2 points are deducted from the group
+- The report is submitted by adding a link to it to the README of the project's GitHub repository
+- The report must state the name of everyone who took part in the project
+- **The deadline for the report is Sun 20.12. at 23:59**
+
 
 ### Make sure that your commits show up correctly on GitHub
 
