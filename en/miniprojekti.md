@@ -5,7 +5,7 @@ title_long: 'Mini project'
 permalink: /en/miniprojekti/
 inheader: yes
 source: miniprojekti.md
-source_commit: 27d8f62
+source_commit: 795f332
 ---
 
 ### News
