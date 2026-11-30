@@ -97,7 +97,7 @@
 - Lecture 11: {{site.luennot-en[11]}} 
   - [Large-scale agile software development](/en/osa5#large-scale-agile-software-development)
   - [The use and benefits of agile methods in the light of research](/en/osa5#the-use-and-benefits-of-agile-methods-in-the-light-of-research)
-  - recording: [youtube](https://youtu.be/xJCggmXk7mw)
+  - recording: [youtube](https://youtu.be/xJCggmXk7mw), [unitube](https://www.helsinki.fi/fi/unitube/video/f8fa072d-ddbf-4f99-b6c2-775b2ed7511c?t=7:29)
   - 2025 recordings: [youtube](https://youtu.be/h11oPrXQU3s), [unitube](https://www.helsinki.fi/fi/unitube/video/4575ff19-bd89-4efa-baef-85c7bb2b91ce)
 - Guest lectures
   - Attending on site earns you 1 course point (0.33 points per lecture)
