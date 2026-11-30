@@ -4,7 +4,7 @@ title: Mini project grading criteria
 inheader: no
 permalink: /en/miniprojektin_arvosteluperusteet/
 source: _mp_arvosteluperusteet.md
-source_commit: 85a3af3
+source_commit: 0f12b4a
 ---
 
 - [Grading criteria for the first sprint](/en/miniprojektin_arvosteluperusteet#grading-criteria-for-the-first-sprint)
