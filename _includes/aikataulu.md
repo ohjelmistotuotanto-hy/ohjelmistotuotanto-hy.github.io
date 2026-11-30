@@ -96,6 +96,7 @@
 - Luento 11: {{site.luennot[11]}} 
   - [Laajan skaalan ketterä ohjelmistokehitys](/osa5#laajan-skaalan-ketter%C3%A4-ohjelmistokehitys)
   - [Ketterien menetelmien käyttö ja hyödyt tutkimuksen valossa](/osa5#ketterien-menetelmien-käyttö-ja-hyödyt-tutkimuksen-valossa)
+  - tallenne: [youtube](https://youtu.be/xJCggmXk7mw)
   - vuoden 2025 tallenteet: [youtube](https://youtu.be/h11oPrXQU3s), [unitube](https://www.helsinki.fi/fi/unitube/video/4575ff19-bd89-4efa-baef-85c7bb2b91ce)
 - Vierailuluennot
   - Osallistumisesta paikan päällä on jaossa 1 kurssipiste (0.33 pistettä per kerta)
