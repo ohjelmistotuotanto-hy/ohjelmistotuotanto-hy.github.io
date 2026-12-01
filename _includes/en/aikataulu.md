@@ -104,7 +104,7 @@
   - Lecture 12: {{site.luennot-en[12]}} 
     - Ville Nordberg (Trail openers): _Can AI be done sustainably?_
     - Irene Nikkarinen (Kesko): _Data science in the year of our Lord 2026_
-    - recording: [youtube](https://youtu.be/KfzMt3giDYM)
+    - recording: [youtube](https://youtu.be/KfzMt3giDYM), [unitube](https://www.helsinki.fi/fi/unitube/video/986c4a97-3fc3-4c87-a4a0-17ec4419559f?t=16:06)
 - Exercises
   - the topics of lecture 11 belong to the week 5 <a href="{{site.stats_url}}/quiz/5">multiple choice quizzes</a>, deadline {{site.moniv-dl-en[5]}}
   - [programming, version control and configuration exercises](/en/tehtavat6), deadline {{site.lask-dl-en[6]}}

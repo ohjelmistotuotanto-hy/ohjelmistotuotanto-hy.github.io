@@ -103,7 +103,7 @@
   - Luento 12: {{site.luennot[12]}} 
     - Ville Nordberg (Trail openers): _Voiko tekoälyä tehdä kestävästi?_
     - Irene Nikkarinen (Kesko): _Datatieteily herran vuonna 2026_
-    - tallenne: [youtube](https://youtu.be/KfzMt3giDYM)
+    - tallenne: [youtube](https://youtu.be/KfzMt3giDYM), [unitube](https://www.helsinki.fi/fi/unitube/video/986c4a97-3fc3-4c87-a4a0-17ec4419559f?t=16:06)
 - Laskarit
   - luennon 11 asiat kuuluvat viikon 5 <a href="{{site.stats_url}}/quiz/5">monivalintatehtäviin</a>, deadline {{site.moniv-dl[5]}}
   - [ohjelmointi/versionhallinta/konfigurointitehtävät](/tehtavat6), deadline {{site.lask-dl[6]}}
