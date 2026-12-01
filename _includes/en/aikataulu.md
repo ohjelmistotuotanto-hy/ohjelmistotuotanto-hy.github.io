@@ -103,7 +103,7 @@
   - Attending on site earns you 1 course point (0.33 points per lecture)
   - Lecture 12: {{site.luennot-en[12]}} 
     - Ville Nordberg (Trail openers): _Can AI be done sustainably?_
-    - Irene Nikkarinen (Kesko): _The life of a data scientist_
+    - Irene Nikkarinen (Kesko): _Data science in the year of our Lord 2026_
 - Exercises
   - the topics of lecture 11 belong to the week 5 <a href="{{site.stats_url}}/quiz/5">multiple choice quizzes</a>, deadline {{site.moniv-dl-en[5]}}
   - [programming, version control and configuration exercises](/en/tehtavat6), deadline {{site.lask-dl-en[6]}}
