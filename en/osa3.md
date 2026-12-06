@@ -5,7 +5,7 @@ title_long: 'Software quality assurance'
 inheader: yes
 permalink: /en/osa3/
 source: osa3.md
-source_commit: 85a3af3
+source_commit: 14715e8
 ---
 
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
