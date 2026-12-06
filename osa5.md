@@ -699,7 +699,7 @@ Mallin keskeinen käsite on tiimin _kognitiivinen kuorma_ (engl. cognitive load)
 Malli tunnistaa neljä tiimityyppiä:
 
 - _virtaan keskittyvä tiimi_ (engl. stream-aligned team) vastaa jostain asiakkaalle arvoa tuottavasta kokonaisuudesta alusta loppuun, samaan tapaan kuin LeSS:n feature-tiimit tai Spotifyn squadit. Valtaosa tiimeistä on tätä tyyppiä.
-- _alustatiimi_ (engl. platform team) tarjoaa muille tiimeille sisäisiä palveluita, esimerkiksi tuotantoympäristöt, CI/CD-putket ja monitoroinnin, niin että tiimit voivat käyttää niitä itsepalveluna
+- _alustatiimi_ (engl. platform team) tarjoaa muille tiimeille sisäisiä palveluita, esimerkiksi tuotantoympäristöt, CI/CD-pipelinet ja monitoroinnin, niin että tiimit voivat käyttää niitä itsepalveluna
 - _mahdollistava tiimi_ (engl. enabling team) auttaa muita tiimejä omaksumaan uusia taitoja ja tekniikoita, hieman Spotifyn jaostojen ja kiltojen tapaan
 - _monimutkaisen osajärjestelmän tiimi_ (engl. complicated-subsystem team) vastaa erityisosaamista vaativasta osasta, esimerkiksi laskenta-algoritmista
 

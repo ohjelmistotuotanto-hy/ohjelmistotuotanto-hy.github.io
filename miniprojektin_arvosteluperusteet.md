@@ -27,7 +27,7 @@ Miniprojektista saa maksimissaan 11 kurssipistettä seuraavien kriteereiden ja p
     - Ryhmätyön sujuvuutta
     - Työskentelyn tasaisuutta
     - Ongelmien rakentavaa esiin nostamista ja muiden auttamista
-    - Kontribuutiota ryhmän tuotoksiin (koodi, testit, deployment pipeline, backlogit)
+    - Kontribuutiota ryhmän tuotoksiin (koodi, testit, CI/CD-pipeline, backlogit)
       - [varmista, että committisi näkyvät GitHubissa oikein](/miniprojektin_arvosteluperusteet#varmista-että-commitisi-näkyvät-githubissa-oikein)
   - **Sankarikoodauksella ei voi kompensoida muuten puutteellista ryhmätyöskentelyä**
   - Kannattaa myös ottaa tosissaan noin 6 tunnin sprinteittäinen työaika. Työajan reilu ylitys ei tuo "lisäpisteitä" vaan pikemminkin päinvastoin.

@@ -29,7 +29,7 @@ You can get at most 11 course points from the mini project according to the foll
     - Smooth group work
     - Steady work
     - Raising problems constructively and helping others
-    - Contribution to the group's outputs (code, tests, deployment pipeline, backlogs)
+    - Contribution to the group's outputs (code, tests, CI/CD pipeline, backlogs)
       - [make sure that your commits show up correctly on GitHub](/en/miniprojektin_arvosteluperusteet#make-sure-that-your-commits-show-up-correctly-on-github)
   - **Hero coding cannot compensate for otherwise deficient group work**
   - Also take the working time of about 6 hours per sprint seriously. Going well over the working time does not bring "extra points", rather the opposite.
