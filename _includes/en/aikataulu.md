@@ -1,4 +1,4 @@
-{% comment %}source: _includes/aikataulu.md source_commit: 536e749{% endcomment %}
+{% comment %}source: _includes/aikataulu.md source_commit: 862159f{% endcomment %}
 ### Week 1
 
 - Lecture 1: {{site.luennot-en[1]}}
