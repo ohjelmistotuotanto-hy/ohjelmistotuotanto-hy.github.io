@@ -58,7 +58,7 @@ Listatuista kokeista vuosien 2020–2023 kokeet pidettiin Moodlessa open book -k
 
 ### Erillis- ja uusintakokeet
 
-Erilliskoe on mahdollisesti suoritettavissa Examinariumissa 1.1.2027 alkaen. Tarkemmat tiedot ja ilmoittautumisohjeet lisätään tälle sivulle myöhemmin.
+Erilliskoe on suoritettavissa Examinariumissa 2.1.2027 alkaen. Tarkemmat tiedot ja ilmoittautumisohjeet lisätään tälle sivulle myöhemmin.
 
 **Erilliskoetta koskevat samat ohjeet kuin kurssikoetta** (ks. yllä) poislukien se, että lunttilappua tai muuta materiaalia ei saa käyttää.
 

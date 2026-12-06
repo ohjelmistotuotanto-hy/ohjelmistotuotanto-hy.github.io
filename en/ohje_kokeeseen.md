@@ -60,7 +60,7 @@ Of the exams listed, those from 2020–2023 were open book exams held in Moodle.
 
 ### Separate exams and retakes
 
-The separate exam will possibly be available in Examinarium from 1.1.2027 onwards. More details and registration instructions will be added to this page later.
+The separate exam will be available in Examinarium from 2.1.2027 onwards. More details and registration instructions will be added to this page later.
 
 **The same instructions apply to the separate exam as to the course exam** (see above), except that no cheat sheet or other material is allowed.
 
