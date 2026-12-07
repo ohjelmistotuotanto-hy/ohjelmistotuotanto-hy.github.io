@@ -28,4 +28,5 @@ jobs:
           context: .
           file: containerization/Dockerfile
           push: true
+          build-args: GIT_SHA=${{ github.sha }}
           tags: ghcr.io/ohjelmistotuotanto-hy/ohtu-materiaali:latest

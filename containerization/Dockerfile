@@ -12,6 +12,10 @@ COPY . .
 RUN bundle _1.17.3_ exec jekyll build -d /site \
   && ruby containerization/rebase.rb /site "$BASE_PATH"
 
+# Commit of the build, served at /ohtu/version.txt to check what is live
+ARG GIT_SHA=unknown
+RUN echo "$GIT_SHA" > /site/version.txt
+
 FROM nginxinc/nginx-unprivileged:alpine
 
 # CVE-2026-111497 (Broccoli2Shell): brotli-libs 1.2.0 in the base image is vulnerable
