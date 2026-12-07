@@ -117,6 +117,7 @@
   - Luento 13: {{site.luennot[13]}}
     - Olli Warro (Bought): Ohjelmistokehittäjä sarjayrittäjänä 
     - Matti Paksula (Donut Lab): _Ohjelmoijasta ohjelmistotuottajaksi_
+    - tallenne: [youtube](https://youtu.be/NCp5YtDfBik), [unitube](https://www.helsinki.fi/fi/unitube/video/302fd6b2-d540-416f-8100-135b2905fcbb?t=14:01)
   - Luento 14: {{site.luennot[14]}}
     - Kasper Hirvikoski (Unity): _Ohjelmistoprojektien johtaminen_
     - Aleksandr Tereshchenko ja Risto Mikkola (Unity): _AI usage at Unity_

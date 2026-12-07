@@ -118,6 +118,7 @@
   - Lecture 13: {{site.luennot-en[13]}}
     - Olli Warro (Bought): A software developer as a serial entrepreneur 
     - Matti Paksula (Donut Lab): _From programmer to software engineer_
+    - recording: [youtube](https://youtu.be/NCp5YtDfBik), [unitube](https://www.helsinki.fi/fi/unitube/video/302fd6b2-d540-416f-8100-135b2905fcbb?t=14:01)
   - Lecture 14: {{site.luennot-en[14]}}
     - Kasper Hirvikoski (Unity): _Leading software projects_
     - Aleksandr Tereshchenko and Risto Mikkola (Unity): _AI usage at Unity_
