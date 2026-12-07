@@ -5,6 +5,7 @@ inheader: no
 permalink: /miniprojektin_arvosteluperusteet/
 ---
 
+- [Henkilökohtainen suoriutuminen](/miniprojektin_arvosteluperusteet#henkilökohtainen-suoriutuminen)
 - [Ensimmäisen sprintin arvosteluperusteet](/miniprojektin_arvosteluperusteet#ensimmäisen-sprintin-arvosteluperusteet)
 - [Toisen sprintin arvosteluperusteet](/miniprojektin_arvosteluperusteet#toisen-sprintin-arvosteluperusteet)
 - [Kolmannen sprintin arvosteluperusteet](/miniprojektin_arvosteluperusteet#kolmannen-sprintin-arvosteluperusteet)
@@ -18,21 +19,26 @@ Miniprojektista saa maksimissaan 11 kurssipistettä seuraavien kriteereiden ja p
   - Prosessiin kuuluvat myös pelisäännöt ja retrospektiivit. Niistä arvioidaan se, että ne on tehty asiallisesti, ei sitä, mitä niissä on päätetty.
   - Toteutettujen ominaisuuksien määrän merkitys arvostelussa on aika pieni mutta ei toki nolla, eli jotain koodiakin tulee tehdä
   - Tarkemmat sprinttikohtaiset arvosteluperusteet alla
-- Henkilökohtainen suoriutumisesta on jaossa -1p ... 1, poikkeustapauksissa -2p tai 2p on mahdollinen
-  - Henkilökohtaisen suoriutumisen pisteet perustuvat lopussa tehtävään vertaisarvioon sekä ryhmän repositoriosta ja backlogeilta näkyvään "digitaaliseen jalanjälkeen"
-  - Henkilökohtaista suoriutumista arvioidessa arvostetaan seuraavia asioita:
-    - Fyysistä ja henkistä läsnäoloa
-    - Aktiivista otetta
-    - Luotettavuutta
-    - Ryhmätyön sujuvuutta
-    - Työskentelyn tasaisuutta
-    - Ongelmien rakentavaa esiin nostamista ja muiden auttamista
-    - Kontribuutiota ryhmän tuotoksiin (koodi, testit, CI/CD-pipeline, backlogit)
-      - [varmista, että committisi näkyvät GitHubissa oikein](/miniprojektin_arvosteluperusteet#varmista-että-commitisi-näkyvät-githubissa-oikein)
-  - **Sankarikoodauksella ei voi kompensoida muuten puutteellista ryhmätyöskentelyä**
-  - Kannattaa myös ottaa tosissaan noin 6 tunnin sprinteittäinen työaika. Työajan reilu ylitys ei tuo "lisäpisteitä" vaan pikemminkin päinvastoin.
+- Henkilökohtaisesta suoriutumisesta on jaossa -1p ... 1p, poikkeustapauksissa -2p tai 2p, ks. [henkilökohtainen suoriutuminen](/miniprojektin_arvosteluperusteet#henkilökohtainen-suoriutuminen)
 
 Perusteeton osallistumattomuus johonkin sprinttiin johtaa miniprojektisuorituksen hylkäämiseen.
+
+### Henkilökohtainen suoriutuminen
+
+Henkilökohtaisesta suoriutumisesta on jaossa -1p ... 1p, poikkeustapauksissa -2p tai 2p on mahdollinen.
+
+- Henkilökohtaisen suoriutumisen pisteet perustuvat lopussa tehtävään vertaisarvioon sekä ryhmän repositoriosta ja backlogeilta näkyvään "digitaaliseen jalanjälkeen"
+- Henkilökohtaista suoriutumista arvioidessa arvostetaan seuraavia asioita:
+  - Fyysistä ja henkistä läsnäoloa
+  - Aktiivista otetta
+  - Luotettavuutta
+  - Ryhmätyön sujuvuutta
+  - Työskentelyn tasaisuutta
+  - Ongelmien rakentavaa esiin nostamista ja muiden auttamista
+  - Kontribuutiota ryhmän tuotoksiin (koodi, testit, CI/CD-pipeline, backlogit)
+    - [varmista, että committisi näkyvät GitHubissa oikein](/miniprojektin_arvosteluperusteet#varmista-että-commitisi-näkyvät-githubissa-oikein)
+- **Sankarikoodauksella ei voi kompensoida muuten puutteellista ryhmätyöskentelyä**
+- Kannattaa myös ottaa tosissaan noin 6 tunnin sprinteittäinen työaika. Työajan reilu ylitys ei tuo "lisäpisteitä" vaan pikemminkin päinvastoin.
 
 ### Ensimmäisen sprintin arvosteluperusteet
 
@@ -223,7 +229,7 @@ Sprintin 4 päätteeksi ei erillistä asiakaspalaveria enää järjestetä.
 
 #### Vertaispalaute
 
-- Arvosteluperusteiden alussa mainittu henkilökohtainen pisteytys perustuu mm. vertaispalautteeseen
+- [Henkilökohtainen pisteytys](/miniprojektin_arvosteluperusteet#henkilökohtainen-suoriutuminen) perustuu mm. vertaispalautteeseen
 - Jokaisen ryhmäläisen tulee antaa **vertaispalaute viimeistään su 20.12. klo 23:59**
   - Vertaispalautteen antaminen on _pakollista_. Jos vertaispalaute puuttuu, ovat miniprojektin henkilökohtaiset pisteet -1.5p
 - Vertaispalautteen antaminen tapahtuu [tehtävänpalautussovelluksen]({{site.stats_url}}) miniproject-tabissa

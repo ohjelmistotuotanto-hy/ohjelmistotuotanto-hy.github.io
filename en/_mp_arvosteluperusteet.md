@@ -7,6 +7,7 @@ source: _mp_arvosteluperusteet.md
 source_commit: 14715e8
 ---
 
+- [Individual performance](/en/miniprojektin_arvosteluperusteet#individual-performance)
 - [Grading criteria for the first sprint](/en/miniprojektin_arvosteluperusteet#grading-criteria-for-the-first-sprint)
 - [Grading criteria for the second sprint](/en/miniprojektin_arvosteluperusteet#grading-criteria-for-the-second-sprint)
 - [Grading criteria for the third sprint](/en/miniprojektin_arvosteluperusteet#grading-criteria-for-the-third-sprint)
@@ -20,21 +21,26 @@ You can get at most 11 course points from the mini project according to the foll
   - The process also includes the ground rules and the retrospectives. What is assessed is that they have been done properly, not what has been decided in them.
   - The number of implemented features matters fairly little in the grading, but not zero, i.e. you need to write some code too
   - More detailed sprint-specific grading criteria below
-- Individual performance is worth -1p ... 1p; in exceptional cases -2p or 2p is possible
-  - The points for individual performance are based on the peer review done at the end and on the "digital footprint" visible in the group's repository and backlogs
-  - When assessing individual performance, the following are valued:
-    - Physical and mental presence
-    - An active approach
-    - Reliability
-    - Smooth group work
-    - Steady work
-    - Raising problems constructively and helping others
-    - Contribution to the group's outputs (code, tests, CI/CD pipeline, backlogs)
-      - [make sure that your commits show up correctly on GitHub](/en/miniprojektin_arvosteluperusteet#make-sure-that-your-commits-show-up-correctly-on-github)
-  - **Hero coding cannot compensate for otherwise deficient group work**
-  - Also take the working time of about 6 hours per sprint seriously. Going well over the working time does not bring "extra points", rather the opposite.
+- Individual performance is worth -1p ... 1p, in exceptional cases -2p or 2p, see [individual performance](/en/miniprojektin_arvosteluperusteet#individual-performance)
 
 Unjustified non-participation in any sprint leads to failing the mini project.
+
+### Individual performance
+
+Individual performance is worth -1p ... 1p; in exceptional cases -2p or 2p is possible.
+
+- The points for individual performance are based on the peer review done at the end and on the "digital footprint" visible in the group's repository and backlogs
+- When assessing individual performance, the following are valued:
+  - Physical and mental presence
+  - An active approach
+  - Reliability
+  - Smooth group work
+  - Steady work
+  - Raising problems constructively and helping others
+  - Contribution to the group's outputs (code, tests, CI/CD pipeline, backlogs)
+    - [make sure that your commits show up correctly on GitHub](/en/miniprojektin_arvosteluperusteet#make-sure-that-your-commits-show-up-correctly-on-github)
+- **Hero coding cannot compensate for otherwise deficient group work**
+- Also take the working time of about 6 hours per sprint seriously. Going well over the working time does not bring "extra points", rather the opposite.
 
 ### Grading criteria for the first sprint
 
@@ -225,7 +231,7 @@ There is no separate customer meeting at the end of sprint 4.
 
 #### Peer review
 
-- The individual scoring mentioned at the beginning of the grading criteria is based on, among other things, the peer review
+- The [individual scoring](/en/miniprojektin_arvosteluperusteet#individual-performance) is based on, among other things, the peer review
 - Every group member must give **peer review by Sun 20.12. at 23:59**
   - Giving peer review is _compulsory_. If the peer review is missing, your individual mini project points are -1.5p
 - Peer review is given on the miniproject tab of the [submission app]({{site.stats_url}})
