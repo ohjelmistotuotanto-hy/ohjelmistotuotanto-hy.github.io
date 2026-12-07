@@ -4,7 +4,7 @@ title: Mini project grading criteria
 inheader: no
 permalink: /en/miniprojektin_arvosteluperusteet/
 source: _mp_arvosteluperusteet.md
-source_commit: 14715e8
+source_commit: 2712d7a
 ---
 
 - [Individual performance](/en/miniprojektin_arvosteluperusteet#individual-performance)
