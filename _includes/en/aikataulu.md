@@ -103,6 +103,7 @@
   - Attending on site earns you 1 course point (0.33 points per lecture)
   - Lecture 12: {{site.luennot-en[12]}} 
     - Ville Nordberg (Trail openers): _Can AI be done sustainably?_
+      - [slides](/misc/can_ai_be_sustainable.pdf)
     - Irene Nikkarinen (Kesko): _Data science in the year of our Lord 2026_
     - recording: [youtube](https://youtu.be/KfzMt3giDYM), [unitube](https://www.helsinki.fi/fi/unitube/video/986c4a97-3fc3-4c87-a4a0-17ec4419559f?t=16:06)
 - Exercises

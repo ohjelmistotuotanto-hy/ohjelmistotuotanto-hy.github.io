@@ -102,6 +102,7 @@
   - Osallistumisesta paikan päällä on jaossa 1 kurssipiste (0.33 pistettä per kerta)
   - Luento 12: {{site.luennot[12]}} 
     - Ville Nordberg (Trail openers): _Voiko tekoälyä tehdä kestävästi?_
+      - [kalvot](/misc/can_ai_be_sustainable.pdf)
     - Irene Nikkarinen (Kesko): _Datatieteily herran vuonna 2026_
     - tallenne: [youtube](https://youtu.be/KfzMt3giDYM), [unitube](https://www.helsinki.fi/fi/unitube/video/986c4a97-3fc3-4c87-a4a0-17ec4419559f?t=16:06)
 - Laskarit
