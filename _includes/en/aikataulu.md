@@ -126,6 +126,7 @@
     - recording: [youtube](https://youtu.be/7LPYXiOQQ8Q), [unitube](https://www.helsinki.fi/fi/unitube/video/89c1d3a2-a7f3-4f96-bc27-b852f54ca031?t=11:40)
   - Lecture 15: {{site.luennot-en[15]}}
     - Tuomas Huhtala (Unity): _Job hunting and starting work in the age of AI_
+    - live on [Unitube](https://video.helsinki.fi/unitube/live-stream.html?room=l16)
 
 - Exercises
   -  [programming, version control and configuration exercises](/en/tehtavat7), deadline {{site.lask-dl-en[7]}}
