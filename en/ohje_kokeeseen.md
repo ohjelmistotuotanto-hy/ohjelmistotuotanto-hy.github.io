@@ -4,7 +4,7 @@ title: Exam instructions
 inheader: no
 permalink: /en/ohje_kokeeseen/
 source: ohje_kokeeseen.md
-source_commit: 534bec5
+source_commit: d121947
 ---
 
 ### Course exam
