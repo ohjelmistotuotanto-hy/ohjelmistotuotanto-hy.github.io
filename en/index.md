@@ -19,7 +19,7 @@ The course arrangements and grading criteria are described in [Part 0](/en/osa0)
 - Lectures
   - Mondays and Tuesdays 12-14 in B123
   - The lectures are streamed live on [Unitube](https://video.helsinki.fi/unitube/live-stream.html?room=l10)
-  - The extra guest lecture on Friday 11.12. in hall CK112 is streamed live on [another Unitube stream](https://video.helsinki.fi/unitube/live-stream.html?room=l16) 
+  - The extra guest lecture on Friday 11.12. in hall CK112 is streamed live on [this Unitube stream](https://video.helsinki.fi/unitube/live-stream.html?room=l16) 
   - The lectures are also recorded, see the [schedule](/en/#schedule). The schedule already includes the recordings of the 2025 lectures
   - [Lecture slides](https://github.com/ohjelmistotuotanto-hy/slides-26)
 - Help with the exercises in the help sessions (paja) in BK107
