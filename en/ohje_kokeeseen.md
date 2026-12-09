@@ -13,7 +13,7 @@ The course exam is held on Tuesday 15.12. at 13–16 (exam time 2.5 hours) in ha
 
 Registering for the exam in Sisu is mandatory. The registration deadline was Sat 5.12. at 23:59.
 
-The exam focuses on essay questions, and you write your answers by hand. It is therefore more similar to the exams of 2019 and earlier than to the open book exams held in Moodle since 2020, where the material was available and the questions were more applied.
+The exam focuses on essay questions, and you write your answers by hand. The exam is more similar to the exams of 2019 and earlier than to the open book exams held in Moodle since 2020, where the material was available and the questions were more applied.
 
 You may bring one A4-sized "cheat sheet" to the exam, with anything you like written on both sides. The sheet must be handwritten by yourself, so a printed or photocopied sheet is not allowed. Writing the sheet is also a good way to revise the course content.
 
