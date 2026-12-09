@@ -11,7 +11,7 @@ Kurssikoe pidetään tiistaina 15.12. klo 13-16 (koeaikaa 2.5 tuntia) salissa A1
 
 Kokeeseen ilmoittautuminen Sisussa on pakollista. Ilmoittautumisen määräaika päättyi la 5.12. klo 23.59.
 
-Koe on esseepainotteinen, eli vastaukset kirjoitetaan käsin. Se muistuttaa siis enemmän vuoden 2019 ja sitä edeltävien vuosien kokeita kuin vuodesta 2020 alkaen Moodlessa pidettyjä open book -kokeita, joissa materiaali oli käytettävissä ja tehtävät olivat enemmän soveltavia.
+Koe on esseepainotteinen ja vastaukset kirjoitetaan käsin. Se muistuttaa siis enemmän vuoden 2019 ja sitä edeltävien vuosien kokeita kuin vuodesta 2020 alkaen Moodlessa pidettyjä open book -kokeita, joissa materiaali oli käytettävissä ja tehtävät olivat enemmän soveltavia.
 
 Kokeessa saa olla mukana yksi A4:n kokoinen "lunttilappu", johon voi kirjoittaa molemmille puolille mitä tahansa. Lapun on oltava itse käsin kirjoitettu, eli tulostettu tai kopioitu lappu ei kelpaa. Lapun laatiminen on samalla hyvä tapa kerrata kurssin asioita.
 
