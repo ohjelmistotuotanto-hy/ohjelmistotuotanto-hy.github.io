@@ -13,7 +13,7 @@ The course exam is held on Tuesday 15.12. at 13–16 (exam time 2.5 hours) in ha
 
 Registering for the exam in Sisu is mandatory. The registration deadline was Sat 5.12. at 23:59.
 
-The exam focuses on essay questions, i.e. you write your answers by hand in your own words. It is therefore more similar to the exams of 2019 and earlier than to the open book exams held in Moodle since 2020, where the material was available and the questions were more applied.
+The exam focuses on essay questions, i.e. you write your answers by hand. It is therefore more similar to the exams of 2019 and earlier than to the open book exams held in Moodle since 2020, where the material was available and the questions were more applied.
 
 You may bring one A4-sized "cheat sheet" to the exam, with anything you like written on both sides. The sheet must be handwritten by yourself, so a printed or photocopied sheet is not allowed. Writing the sheet is also a good way to revise the course content.
 
@@ -46,6 +46,7 @@ The guest lectures are not part of the exam.
 
 Exams from previous years can be found on the old course pages (in Finnish), e.g.
 
+- [autumn 2024](/koe2024)
 - [autumn 2023](/koe2023)
 - [autumn 2022](/koe2022)
 - [autumn 2021](/koe2021)
@@ -56,7 +57,7 @@ Exams from previous years can be found on the old course pages (in Finnish), e.g
 - [spring 2017](https://github.com/mluukkai/ohtu2017)
 - [spring 2016](https://github.com/mluukkai/ohtu2016)
 
-Of the exams listed, those from 2020–2023 were open book exams held in Moodle.
+Of the exams listed, those from 2020–2024 were open book exams held in Moodle.
 
 ### Separate exams and retakes
 

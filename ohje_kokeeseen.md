@@ -11,7 +11,7 @@ Kurssikoe pidetään tiistaina 15.12. klo 13-16 (koeaikaa 2.5 tuntia) salissa A1
 
 Kokeeseen ilmoittautuminen Sisussa on pakollista. Ilmoittautumisen määräaika päättyi la 5.12. klo 23.59.
 
-Koe on esseepainotteinen, eli vastaukset kirjoitetaan käsin omin sanoin. Se muistuttaa siis enemmän vuoden 2019 ja sitä edeltävien vuosien kokeita kuin vuodesta 2020 alkaen Moodlessa pidettyjä open book -kokeita, joissa materiaali oli käytettävissä ja tehtävät olivat enemmän soveltavia.
+Koe on esseepainotteinen, eli vastaukset kirjoitetaan käsin. Se muistuttaa siis enemmän vuoden 2019 ja sitä edeltävien vuosien kokeita kuin vuodesta 2020 alkaen Moodlessa pidettyjä open book -kokeita, joissa materiaali oli käytettävissä ja tehtävät olivat enemmän soveltavia.
 
 Kokeessa saa olla mukana yksi A4:n kokoinen "lunttilappu", johon voi kirjoittaa molemmille puolille mitä tahansa. Lapun on oltava itse käsin kirjoitettu, eli tulostettu tai kopioitu lappu ei kelpaa. Lapun laatiminen on samalla hyvä tapa kerrata kurssin asioita.
 
@@ -44,6 +44,7 @@ Vierailuluennot eivät kuulu koealueeseen.
 
 Edellisten vuosien kokeita on nähtävillä vanhoilla kurssisivuilla, esim.
 
+- [syksy 2024](/koe2024)
 - [syksy 2023](/koe2023)
 - [syksy 2022](/koe2022)
 - [syksy 2021](/koe2021)
@@ -54,7 +55,7 @@ Edellisten vuosien kokeita on nähtävillä vanhoilla kurssisivuilla, esim.
 - [kevät 2017](https://github.com/mluukkai/ohtu2017)
 - [kevät 2016](https://github.com/mluukkai/ohtu2016)
 
-Listatuista kokeista vuosien 2020–2023 kokeet pidettiin Moodlessa open book -kokeina.
+Listatuista kokeista vuosien 2020–2024 kokeet pidettiin Moodlessa open book -kokeina.
 
 ### Erillis- ja uusintakokeet
 
