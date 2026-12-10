@@ -208,7 +208,7 @@ Tehdään sovellus muutamassa vaiheessa. **Commitoi jokaisen vaiheen jälkeen**,
 
 <input type="checkbox"> Käy läpi agentin tekemä koodi sekä testit. Jos koodissa on jotain sinulle vierasta, pyydä agenttia selittämään, mistä on kyse
 
-Tehdään vielä koodille katselmointi uudelleenkäytettävän [prompt-tiedoston](/genai/#prompt-tiedostot-ja-räätälöidyt-agentit) <span class="vain-opencode">(OpenCodessa [komento](https://opencode.ai/docs/commands/))</span> avulla.
+Tehdään vielä koodille katselmointi uudelleenkäytettävän [prompt-tiedoston](/genai/#prompt-tiedostot-ja-räätälöidyt-agentit) <span class="vain-opencode">(OpenCodessa tiedostosta käytetään nimeä [command](https://opencode.ai/docs/commands/))</span> avulla.
 
 <input type="checkbox"> Lue ennen jatkamista materiaalin [Tekoäly ohjelmistotuotannossa](/genai/) viikon 7 osuuden [Agentin laajentaminen ja räätälöinti](/genai/#agentin-laajentaminen-ja-räätälöinti-viikko-7) johdanto ja luku [Prompt-tiedostot ja räätälöidyt agentit](/genai/#prompt-tiedostot-ja-räätälöidyt-agentit).
 
@@ -249,7 +249,7 @@ agent: plan
 Katselmoi projektin koodi ...
 ```
 
-<input type="checkbox"> Suorita katselmointi komennolla `/katselmointi`
+<input type="checkbox"> Suorita katselmointi komennolla `/katselmointi`. Jos komentoa ei löydy, käynnistä OpenCode uudelleen: OpenCode lataa komentotiedostot vain käynnistyessään.
 </div>
 
 <input type="checkbox"> Tarkista, noudattiko agentti prompt-tiedoston ohjeita: kävikö se läpi kaikki tiedostot, ja onko raportti pyydetyn muotoinen (voit kysyä tätä agentilta). Jos ei, pyydä agenttia parantamaan tarvittaessa prompt-tiedostoa ja tekemään uusi katselmointi.
@@ -435,7 +435,7 @@ Projektin omat skillsit näkyvät otsikon _project_ alla. Otsikon _plugin_ alla 
 </div>
 
 <div class="vain-opencode" markdown="1">
-<input type="checkbox"> Varmista, että OpenCode löytää skillsin. OpenCodessa ei ole komentoa `/skills`, joten kysy agentilta, mitä skillsejä sillä on käytössä. Jos skillsiä ei löydy, tarkista tiedoston sijainti ja nimi sekä se, että otsakkeen `name` vastaa hakemiston nimeä.
+<input type="checkbox"> Varmista, että OpenCode löytää skillsin. OpenCodessa ei ole komentoa `/skills`, joten kysy agentilta, mitä skillsejä sillä on käytössä. Jos skillsiä ei löydy, tarkista tiedoston sijainti ja nimi sekä se, että otsakkeen `name` vastaa hakemiston nimeä. OpenCode lataa skillsit vain käynnistyessään, joten käynnistä se uudelleen skillsin luomisen jälkeen.
 </div>
 
 <input type="checkbox"> Aloita uusi <span class="vain-copilot">chat-keskustelu</span><span class="vain-opencode">keskustelu komennolla `/new`</span> ja pyydä agenttia esim. tarkastamaan, toimiiko sovelluksen käyttöliittymä, mainitsematta skillsiä. Tarkista <span class="vain-copilot">chatin työvaiheista</span><span class="vain-opencode">keskustelusta</span>, latasiko agentti skillsin käyttöönsä<span class="vain-opencode"> (skillsin lataus näkyy `skill`-työkalun kutsuna)</span>. Jos ei ladannut, paranna kuvausta ja kokeile uudelleen
@@ -452,7 +452,7 @@ metadata:
   opencode/slash: "true"
 ```
 
-Lisää määrittely ja kokeile komentoa `/ui-testaus`
+Lisää määrittely, käynnistä OpenCode uudelleen ja kokeile komentoa `/ui-testaus`
 </div>
 
 <input type="checkbox"> Tee käyttöliittymään jokin pieni muutos ja pyydä agenttia varmistamaan, että sovellus toimii edelleen. Käyttääkö agentti skillsiä?
@@ -476,7 +476,7 @@ Kerro raportissa
 
 Valmiiden palvelinten lisäksi MCP-palvelimen voi toteuttaa myös itse. Näin agentin käyttöön saa esim. oman sovelluksen toiminnallisuutta tai yrityksen sisäistä dataa. Toteutetaan oma MCP-palvelin, jonka avulla agentti voi tehdä kyselyjä NHL-tilastoihin viikon 6 koodia hyödyntäen.
 
-Palvelin on tavallinen Python-ohjelma, jonka funktiot merkitään dekoraattorilla `@mcp.tool()`. MCP-kirjasto muodostaa funktioiden tyyppimäärittelyistä ja docstringeistä työkalujen kuvaukset, joiden perusteella agentti päättää, milloin ja miten työkaluja kutsutaan. <span class="vain-copilot">VS Code</span><span class="vain-opencode">OpenCode</span> käynnistää palvelimen taustalle, ja agentti kommunikoi sen kanssa standardisyötteen ja -tulosteen välityksellä.
+Palvelin on tavallinen Python-ohjelma, jonka funktiot merkitään [dekoraattorilla](/genai/#oma-mcp-palvelin) `@mcp.tool()`. MCP-kirjasto muodostaa funktioiden tyyppimäärittelyistä ja docstringeistä työkalujen kuvaukset, joiden perusteella agentti päättää, milloin ja miten työkaluja kutsutaan. <span class="vain-copilot">VS Code</span><span class="vain-opencode">OpenCode</span> käynnistää palvelimen taustalle, ja agentti kommunikoi sen kanssa standardisyötteen ja -tulosteen välityksellä.
 
 <input type="checkbox"> Kopioi viikon 6 projekti _query-language_ palautusrepositorioosi hakemiston _viikko7_ sisälle<span class="vain-copilot"> ja avaa se VS Codessa omana workspacenaan</span>
 
@@ -489,7 +489,7 @@ from mcp.server import MCPServer
 from statistics import Statistics
 from player_reader import PlayerReader
 
-URL = "https://studies.cs.helsinki.fi/nhlstats/2024-25/players.txt"
+URL = "https://studies.cs.helsinki.fi/nhlstats/2024-25/players"
 stats = Statistics(PlayerReader(URL))
 
 mcp = MCPServer("NHL-tilastot")
@@ -505,7 +505,7 @@ if __name__ == "__main__":
     mcp.run()
 ```
 
-**Huom:** MCP-kirjasto kehittyy nopeasti. Jos yllä oleva import ei toimi, käytössäsi on kirjaston vanhempi versio, jossa palvelinluokka on `FastMCP` ja se importataan `from mcp.server.fastmcp import FastMCP`.
+> **Huom:** MCP-kirjasto kehittyy nopeasti. Jos yllä oleva import ei toimi, käytössäsi on kirjaston vanhempi versio, jossa palvelinluokka on `FastMCP` ja se importataan `from mcp.server.fastmcp import FastMCP`.
 
 [MCP Inspector](https://github.com/modelcontextprotocol/inspector) on selainpohjainen työkalu, jolla MCP-palvelinta voi testata ilman agenttia. Inspectorilla voi kutsua palvelimen työkaluja käsin ja nähdä, mitä palvelin agentille tarjoaa: työkalujen nimet, kuvaukset ja parametrit.
 
@@ -561,6 +561,8 @@ Voit toteuttaa työkalut itse tai agentin avulla, mutta varmista, että ymmärr�
 }
 ```
 
+<input type="checkbox"> Käynnistä palvelin klikkaamalla tiedostossa palvelimen nimen `"nhl"` yläpuolella näkyvää _Start_-linkkiä, ja varmista chatin työkaluvalikosta (_Configure Tools_), että palvelimen työkalut ovat agentin käytössä
+
 Jos palvelin ei käynnisty, koska VS Code ei löydä komentoa `uv`, toimi kuten [edellisen tehtävän](#6-mcp-ja-skillsit-tekoäly) Playwright-palvelimen kohdalla, eli kirjoita konfiguraatioon `uv`:n koko polku (`which uv`).
 </div>
 
@@ -580,10 +582,12 @@ Jos palvelin ei käynnisty, koska VS Code ei löydä komentoa `uv`, toimi kuten 
 }
 ```
 
+<input type="checkbox"> Käynnistä OpenCode uudelleen projektin hakemistossa, sillä se käynnistää palvelimet käynnistyessään. Varmista terminaalissa komennolla `opencode mcp list`, että palvelin on käynnissä
+
 Jos palvelin ei käynnisty, koska OpenCode ei löydä komentoa `uv`, toimi kuten [edellisen tehtävän](#6-mcp-ja-skillsit-tekoäly) Playwright-palvelimen kohdalla, eli kirjoita konfiguraatioon `uv`:n koko polku (`which uv`).
 </div>
 
-<input type="checkbox"> Käynnistä palvelin<span class="vain-opencode"> käynnistämällä OpenCode projektin hakemistossa</span> ja kysy agentilta luonnollisella kielellä kysymyksiä, joihin se tarvitsee palvelimesi työkaluja, esim. _"Keillä NYR:n pelaajilla on vähintään 10 maalia mutta alle 20 maalia?"_ tai _"Kuka Edmontonin pelaaja teki eniten pisteitä?"_
+<input type="checkbox"> Kysy agentilta luonnollisella kielellä kysymyksiä, joihin se tarvitsee palvelimesi työkaluja, esim. _"Keillä NYR:n pelaajilla on vähintään 10 maalia mutta alle 20 maalia?"_ tai _"Kuka Edmontonin pelaaja teki eniten pisteitä?"_
 
 <input type="checkbox"> Seuraa, mitä työkaluja agentti kutsuu ja millä parametreilla
 
@@ -649,8 +653,8 @@ Pohdi kirjoituksessasi ainakin seuraavia:
 
 ### 9. Kurssipalaute
 
-Anna kurssipalautetta osoitteessa <{{site.norppa}}>. Voit antaa palautteen myös kokeen jälkeen. Rasti tähän tehtävään on lupaus siitä, että annat palautteen jossain vaiheessa. **Palautetta voi antaa välillä 9.–26.12.2026**. 
+Anna kurssipalautetta osoitteessa <{{site.norppa}}>. Voit antaa palautteen myös kokeen jälkeen. Rasti tähän tehtävään on lupaus siitä, että annat palautteen jossain vaiheessa. **Palautetta voi antaa välillä 10.–26.12.2026**. 
 
-**HUOM** jos menet palautteenanto-osoitteeseen ennen loppupalautteen alkupäivää, näet kurssin "jatkuvan palauten" lomakkeen. Tässä tehtävässä tarkoitetaan kuitenkin 9.12. aukeavaa normaalia loppupalautetta.
+**HUOM** jos menet palautteenanto-osoitteeseen ennen loppupalautteen alkupäivää, näet kurssin "jatkuvan palauten" lomakkeen. Tässä tehtävässä tarkoitetaan kuitenkin 10.12. aukeavaa normaalia loppupalautetta.
 
 {% include submission_instructions.md %}

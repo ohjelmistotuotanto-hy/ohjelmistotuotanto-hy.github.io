@@ -210,7 +210,7 @@ Let us build the application in a few phases. **Commit after each phase**, so th
 
 <input type="checkbox"> Go through the code and the tests made by the agent. If there is something in the code that is unfamiliar to you, ask the agent to explain what it is about
 
-Let us also review the code with the help of a reusable [prompt file](/en/genai/#prompt-files-and-custom-agents) <span class="vain-opencode">(in OpenCode a [command](https://opencode.ai/docs/commands/))</span>.
+Let us also review the code with the help of a reusable [prompt file](/en/genai/#prompt-files-and-custom-agents) <span class="vain-opencode">(in OpenCode the file is called a [command](https://opencode.ai/docs/commands/))</span>.
 
 <input type="checkbox"> Before continuing, read the introduction of the week 7 section [Extending and customising the agent](/en/genai/#extending-and-customising-the-agent-week-7) of the material [AI in software engineering](/en/genai/) and the chapter [Prompt files and custom agents](/en/genai/#prompt-files-and-custom-agents).
 
@@ -251,7 +251,7 @@ agent: plan
 Review the project's code ...
 ```
 
-<input type="checkbox"> Run the review with the command `/katselmointi`
+<input type="checkbox"> Run the review with the command `/katselmointi`. If the command is not found, restart OpenCode: it loads command files only when it starts.
 </div>
 
 <input type="checkbox"> Check whether the agent followed the instructions of the prompt file: did it go through all the files, and is the report in the requested format (you can ask the agent about this). If not, ask the agent to improve the prompt file if needed and to do a new review.
@@ -437,7 +437,7 @@ The project's own skills are shown under the heading _project_. Under the headin
 </div>
 
 <div class="vain-opencode" markdown="1">
-<input type="checkbox"> Make sure that OpenCode finds the skill. OpenCode has no `/skills` command, so ask the agent which skills it has available. If the skill is not found, check the location and name of the file and that `name` in the header matches the name of the directory.
+<input type="checkbox"> Make sure that OpenCode finds the skill. OpenCode has no `/skills` command, so ask the agent which skills it has available. If the skill is not found, check the location and name of the file and that `name` in the header matches the name of the directory. OpenCode loads skills only when it starts, so restart it after creating the skill.
 </div>
 
 <input type="checkbox"> Start a new <span class="vain-copilot">chat conversation</span><span class="vain-opencode">conversation with the command `/new`</span> and ask the agent e.g. to check whether the application's user interface works, without mentioning the skill. Check from <span class="vain-copilot">the steps in the chat</span><span class="vain-opencode">the conversation</span> whether the agent loaded the skill<span class="vain-opencode"> (loading a skill shows up as a call of the `skill` tool)</span>. If it did not, improve the description and try again
@@ -454,7 +454,7 @@ metadata:
   opencode/slash: "true"
 ```
 
-Add the definition and try the command `/ui-testaus`
+Add the definition, restart OpenCode and try the command `/ui-testaus`
 </div>
 
 <input type="checkbox"> Make some small change to the user interface and ask the agent to make sure that the application still works. Does the agent use the skill?
@@ -478,7 +478,7 @@ In the report, tell
 
 In addition to ready-made servers, you can also implement an MCP server yourself. This way you can give the agent access to e.g. the functionality of your own application or a company's internal data. Let us implement our own MCP server that lets the agent make queries on NHL statistics using the code of week 6.
 
-The server is an ordinary Python program whose functions are marked with the decorator `@mcp.tool()`. From the type definitions and docstrings of the functions, the MCP library forms descriptions of the tools, based on which the agent decides when and how the tools are called. <span class="vain-copilot">VS Code</span><span class="vain-opencode">OpenCode</span> starts the server in the background, and the agent communicates with it through standard input and output.
+The server is an ordinary Python program whose functions are marked with the [decorator](/en/genai/#your-own-mcp-server) `@mcp.tool()`. From the type definitions and docstrings of the functions, the MCP library forms descriptions of the tools, based on which the agent decides when and how the tools are called. <span class="vain-copilot">VS Code</span><span class="vain-opencode">OpenCode</span> starts the server in the background, and the agent communicates with it through standard input and output.
 
 <input type="checkbox"> Copy the week 6 project _query-language_ to your submission repository inside the directory _viikko7_<span class="vain-copilot"> and open it in VS Code as its own workspace</span>
 
@@ -491,7 +491,7 @@ from mcp.server import MCPServer
 from statistics import Statistics
 from player_reader import PlayerReader
 
-URL = "https://studies.cs.helsinki.fi/nhlstats/2024-25/players.txt"
+URL = "https://studies.cs.helsinki.fi/nhlstats/2024-25/players"
 stats = Statistics(PlayerReader(URL))
 
 mcp = MCPServer("NHL-tilastot")
@@ -507,7 +507,7 @@ if __name__ == "__main__":
     mcp.run()
 ```
 
-**Note:** the MCP library is evolving quickly. If the import above does not work, you have an older version of the library, in which the server class is `FastMCP` and it is imported with `from mcp.server.fastmcp import FastMCP`.
+> **Note:** the MCP library is evolving quickly. If the import above does not work, you have an older version of the library, in which the server class is `FastMCP` and it is imported with `from mcp.server.fastmcp import FastMCP`.
 
 [MCP Inspector](https://github.com/modelcontextprotocol/inspector) is a browser-based tool for testing an MCP server without an agent. With the Inspector you can call the server's tools by hand and see what the server offers to the agent: the names, descriptions and parameters of the tools.
 
@@ -563,6 +563,8 @@ You can implement the tools yourself or with the agent, but make sure that you u
 }
 ```
 
+<input type="checkbox"> Start the server by clicking the _Start_ link shown above the server name `"nhl"` in the file, and check from the chat's tools menu (_Configure Tools_) that the server's tools are available to the agent
+
 If the server does not start because VS Code does not find the command `uv`, do as with the Playwright server in the [previous exercise](#6-mcp-and-skills-ai), i.e. write the full path of `uv` (`which uv`) into the configuration.
 </div>
 
@@ -582,10 +584,12 @@ If the server does not start because VS Code does not find the command `uv`, do 
 }
 ```
 
+<input type="checkbox"> Restart OpenCode in the project directory, since it starts the servers when it starts. Make sure in the terminal with the command `opencode mcp list` that the server is running
+
 If the server does not start because OpenCode does not find the command `uv`, do as with the Playwright server in the [previous exercise](#6-mcp-and-skills-ai), i.e. write the full path of `uv` (`which uv`) into the configuration.
 </div>
 
-<input type="checkbox"> Start the server<span class="vain-opencode"> by starting OpenCode in the project directory</span> and ask the agent questions in natural language for which it needs your server's tools, e.g. _"Which NYR players have at least 10 goals but fewer than 20 goals?"_ or _"Which Edmonton player scored the most points?"_
+<input type="checkbox"> Ask the agent questions in natural language for which it needs your server's tools, e.g. _"Which NYR players have at least 10 goals but fewer than 20 goals?"_ or _"Which Edmonton player scored the most points?"_
 
 <input type="checkbox"> Follow which tools the agent calls and with which parameters
 
@@ -651,8 +655,8 @@ In your text, reflect on at least the following:
 
 ### 9. Course feedback
 
-Give course feedback at <{{site.norppa}}>. You can also give the feedback after the exam. The checkmark for this exercise is a promise that you will give feedback at some point. **Feedback can be given between 9 and 26 December 2026**. 
+Give course feedback at <{{site.norppa}}>. You can also give the feedback after the exam. The checkmark for this exercise is a promise that you will give feedback at some point. **Feedback can be given between 10 and 26 December 2026**. 
 
-**NOTE** if you go to the feedback address before the start date of the final feedback, you will see the course's "continuous feedback" form. This exercise, however, refers to the normal final feedback that opens on 9 December.
+**NOTE** if you go to the feedback address before the start date of the final feedback, you will see the course's "continuous feedback" form. This exercise, however, refers to the normal final feedback that opens on 10 December.
 
 {% include en/submission_instructions.md %}
