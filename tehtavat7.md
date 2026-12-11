@@ -445,14 +445,8 @@ Projektin omat skillsit näkyvät otsikon _project_ alla. Otsikon _plugin_ alla 
 </div>
 
 <div class="vain-opencode" markdown="1">
-<input type="checkbox"> Skillsin voi käynnistää myös itse kirjoittamalla `/` ja skillsin nimen. OpenCodessa tämä edellyttää, että skillsin otsakkeeseen lisätään seuraava:
-
-```yaml
-metadata:
-  opencode/slash: "true"
-```
-
-Lisää määrittely, käynnistä OpenCode uudelleen ja kokeile komentoa `/ui-testaus`
+<input type="checkbox"> Skillsin voi käynnistää myös itse OpenCodessa kirjoittamalla `@` ja skillsin nimen. 
+Kokeile komentoa kirjoitamalla Opencodeen `@ui-testaus`
 </div>
 
 <input type="checkbox"> Tee käyttöliittymään jokin pieni muutos ja pyydä agenttia varmistamaan, että sovellus toimii edelleen. Käyttääkö agentti skillsiä?
