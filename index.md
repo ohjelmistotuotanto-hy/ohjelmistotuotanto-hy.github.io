@@ -17,7 +17,6 @@ Kurssin opetusjärjestelyt ja arvosteluperusteet on kuvattu [osassa 0](/osa0), l
 - Luennot
   - Maanantaisin ja tiistaisin klo 12-14 B123
   - Luennot ovat nähtävissä livenä [Unitubessa](https://video.helsinki.fi/unitube/live-stream.html?room=l10) 
-  - Perjantain 11.12. ylimääräinen vierailuluento salissa CK112 näkyy livenä [tässä Unitube-striimissä](https://video.helsinki.fi/unitube/live-stream.html?room=l16)
   - Luennoista tulee myös tallenteet, ks. [aikataulu](/#aikataulu). Aikataulussa ovat jo valmiiksi vuoden 2025 luentojen tallenteet
   - [Luentokalvot](https://github.com/ohjelmistotuotanto-hy/slides-26)
 - Apua tehtävien tekoon pajassa BK107

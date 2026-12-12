@@ -103,9 +103,8 @@
   - Attending on site earns you 1 course point (0.33 points per lecture)
   - Lecture 12: {{site.luennot-en[12]}} 
     - Ville Nordberg (Trail openers): _Can AI be done sustainably?_
-      - [slides](/misc/can_ai_be_sustainable.pdf)
+      - [youtube](https://youtu.be/4Cwo7Hfj7RE), [slides](/misc/can_ai_be_sustainable.pdf)
     - Irene Nikkarinen (Kesko): _Data science in the year of our Lord 2026_
-    - recording: [youtube](https://youtu.be/KfzMt3giDYM), [unitube](https://www.helsinki.fi/fi/unitube/video/986c4a97-3fc3-4c87-a4a0-17ec4419559f?t=16:06)
 - Exercises
   - the topics of lecture 11 belong to the week 5 <a href="{{site.stats_url}}/quiz/5">multiple choice quizzes</a>, deadline {{site.moniv-dl-en[5]}}
   - [programming, version control and configuration exercises](/en/tehtavat6), deadline {{site.lask-dl-en[6]}}
@@ -126,7 +125,7 @@
     - recording: [youtube](https://youtu.be/7LPYXiOQQ8Q), [unitube](https://www.helsinki.fi/fi/unitube/video/89c1d3a2-a7f3-4f96-bc27-b852f54ca031?t=11:40)
   - Lecture 15: {{site.luennot-en[15]}}
     - Tuomas Huhtala (Unity): _Job hunting and starting work in the age of AI_
-    - live on [Unitube](https://video.helsinki.fi/unitube/live-stream.html?room=l16)
+    - recording: [youtube](https://youtu.be/i6LmCVMDWCs)
 
 - Exercises
   -  [programming, version control and configuration exercises](/en/tehtavat7), deadline {{site.lask-dl-en[7]}}

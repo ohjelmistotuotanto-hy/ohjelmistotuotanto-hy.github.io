@@ -102,9 +102,8 @@
   - Osallistumisesta paikan päällä on jaossa 1 kurssipiste (0.33 pistettä per kerta)
   - Luento 12: {{site.luennot[12]}} 
     - Ville Nordberg (Trail openers): _Voiko tekoälyä tehdä kestävästi?_
-      - [kalvot](/misc/can_ai_be_sustainable.pdf)
+      - [youtube](https://youtu.be/4Cwo7Hfj7RE), [kalvot](/misc/can_ai_be_sustainable.pdf)
     - Irene Nikkarinen (Kesko): _Datatieteily herran vuonna 2026_
-    - tallenne: [youtube](https://youtu.be/KfzMt3giDYM), [unitube](https://www.helsinki.fi/fi/unitube/video/986c4a97-3fc3-4c87-a4a0-17ec4419559f?t=16:06)
 - Laskarit
   - luennon 11 asiat kuuluvat viikon 5 <a href="{{site.stats_url}}/quiz/5">monivalintatehtäviin</a>, deadline {{site.moniv-dl[5]}}
   - [ohjelmointi/versionhallinta/konfigurointitehtävät](/tehtavat6), deadline {{site.lask-dl[6]}}
@@ -125,7 +124,7 @@
     - tallenne: [youtube](https://youtu.be/7LPYXiOQQ8Q), [unitube](https://www.helsinki.fi/fi/unitube/video/89c1d3a2-a7f3-4f96-bc27-b852f54ca031?t=11:40)
   - Luento 15: {{site.luennot[15]}}
     - Tuomas Huhtala (Unity): _Työnhaku ja töiden aloittaminen AI-aikana_
-    - livenä [Unitubessa](https://video.helsinki.fi/unitube/live-stream.html?room=l16)
+    - tallenne: [youtube](https://youtu.be/i6LmCVMDWCs)
 
 - Laskarit
   -  [ohjelmointi/versionhallinta/konfigurointitehtävät](/tehtavat7), deadline {{site.lask-dl[7]}}
