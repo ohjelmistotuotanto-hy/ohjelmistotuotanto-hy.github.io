@@ -2,7 +2,7 @@
 layout: home
 permalink: /en/
 source: index.md
-source_commit: 51c4745
+source_commit: c0313ff
 ---
 
 The course covers the fundamentals of managing software development projects, their phases and their tools, with a particular
