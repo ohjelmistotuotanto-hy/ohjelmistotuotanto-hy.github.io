@@ -4,7 +4,7 @@ title: Week 7
 inheader: no
 permalink: /en/tehtavat7/
 source: tehtavat7.md
-source_commit: 142da32
+source_commit: e88d319
 ---
 
 *The deadline for the exercises below is {{site.lask-dl-en[7]}}*
@@ -449,14 +449,8 @@ The project's own skills are shown under the heading _project_. Under the headin
 </div>
 
 <div class="vain-opencode" markdown="1">
-<input type="checkbox"> You can also start a skill yourself by typing `/` and the name of the skill. In OpenCode this requires that the following is added to the skill's header:
-
-```yaml
-metadata:
-  opencode/slash: "true"
-```
-
-Add the definition, restart OpenCode and try the command `/ui-testaus`
+<input type="checkbox"> In OpenCode you can also start a skill yourself by typing `@` and the name of the skill.
+Try the command by typing `@ui-testaus` into OpenCode
 </div>
 
 <input type="checkbox"> Make some small change to the user interface and ask the agent to make sure that the application still works. Does the agent use the skill?
