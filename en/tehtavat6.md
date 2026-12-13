@@ -4,7 +4,7 @@ title: Week 6
 inheader: no
 permalink: /en/tehtavat6/
 source: tehtavat6.md
-source_commit: 536e749
+source_commit: 15d887c
 ---
 
 {% include en/laskari_info.md part=6 %}
