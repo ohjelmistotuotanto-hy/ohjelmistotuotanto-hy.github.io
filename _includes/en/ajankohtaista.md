@@ -4,6 +4,7 @@
   <ul style="margin-bottom: -2px">
     <li>The course exam is on Tue 15.12. at 13–16 in halls A111 and B123, see the <a href="/en/ohje_kokeeseen/">exam instructions</a></li>
     <li><a href="/en/miniprojektin_arvosteluperusteet#final-steps">Final steps</a> of the <a href="/en/miniprojekti">mini project</a>: peer review and report by Sun 20.12. at 23:59</li>
+    <li>The deadline for the week 7 <a href="/en/tehtavat7">exercises</a> is Sun 20.12. at 23:59</li>
   </ul>
 
 </div>

@@ -12,7 +12,6 @@ source_commit: c3187f6
 
 <div style="color:black; border-style: solid; border-width: thick; border-color: green; padding: 10px; margin-bottom: 15px; padding: 10px; background-color: #F1EFEF;">
   <ul style="margin-bottom: -2px">
-    <li><a href="/en/miniprojektin_arvosteluperusteet/#grading-criteria-for-the-fourth-sprint">Grading criteria</a> for the fourth sprint</li>
     <li><a href="/en/miniprojektin_arvosteluperusteet/#final-steps">Final steps</a> of the mini project: peer review and report by Sun 20.12. at 23:59</li>
   </ul>
 </div>

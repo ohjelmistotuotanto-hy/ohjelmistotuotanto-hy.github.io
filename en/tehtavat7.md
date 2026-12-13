@@ -7,6 +7,8 @@ source: tehtavat7.md
 source_commit: 142da32
 ---
 
+*The deadline for the exercises below is {{site.lask-dl-en[7]}}*
+
 ### Typos or unclear instructions in the exercises?
 
 {% include en/typo_instructions.md %}

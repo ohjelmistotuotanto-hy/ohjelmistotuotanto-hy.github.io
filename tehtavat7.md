@@ -5,6 +5,8 @@ inheader: no
 permalink: /tehtavat7/
 ---
 
+*Allaolevien tehtävien deadline on {{site.lask-dl[7]}}*
+
 ### Typoja tai epäselvyyksiä tehtävissä?
 
 {% include typo_instructions.md %}
