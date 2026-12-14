@@ -428,7 +428,7 @@ Kuvaus ei kuitenkaan kerro esimerkiksi sitä, miten backlogien suhteen tulisi to
 
 ### Laajan skaalan ketterät menetelmät
 
-2010-luvulta alkaen ketterän skaalaamiseen on alettu kiinnittää enemmän huomiota ja on esitelty useita laajan mittakaavan ketteriä menetelmiä. Näistä eniten huomiota saaneet ovat Scaled Agile Framework eli
+2010-luvulta alkaen ketterään skaalaamiseen on alettu kiinnittää enemmän huomiota ja on esitelty useita laajan mittakaavan ketteriä menetelmiä. Näistä eniten huomiota saaneet ovat Scaled Agile Framework eli
 [SAFe](https://framework.scaledagile.com/), Large Scale Scrum eli [LeSS](https://less.works) ja jossain määrin myös Disciplined Agile eli [DA](https://www.pmi.org/disciplined-agile) sekä [Scrum@scale](https://www.scrumatscale.com/).
 
 Yhteistä näille on se, että ne laajentavat ketteryyttä ottamalla mukaan lean-ajattelua. Toisin kuin ketterät menetelmät, lean on lähtökohtaisesti tarkoitettu toimimaan todella suuressa skaalassa ja se sisältääkin enemmän koko organisaation toimintaa ohjaavia periaatteita kuin perinteinen ketterä. Käsitellään nyt hieman tarkemmin SAFe:a ja LeSS:iä.
