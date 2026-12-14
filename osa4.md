@@ -271,7 +271,7 @@ Myös palvelimen sisäinen rakenne on kerroksellinen, ja kerrokset näkyvät suo
 - _services_ sisältää sovelluslogiikan, esim. sen, kuka saa nähdä minkäkin kurssin palautteet
 - _models_ sisältää tietokantataulujen määrittelyt, joiden avulla data tallennetaan PostgreSQL-tietokantaan
 
-Rakenne on siis hyvin samankaltainen kuin aiemmin esitellyssä verkkokaupassa. Usein tarvittavia tietoja palvelin säilyttää lisäksi Redis-välimuistissa, jonka ansiossta niitä ei tarvitse hakea SQL-tietokannasta jokaisen pyynnön yhteydessä.
+Rakenne on siis hyvin samankaltainen kuin aiemmin esitellyssä verkkokaupassa. Usein tarvittavia tietoja palvelin säilyttää lisäksi Redis-välimuistissa, jonka ansiosta niitä ei tarvitse hakea SQL-tietokannasta jokaisen pyynnön yhteydessä.
 
 #### Norppa osana palveluiden kokonaisuutta
 
